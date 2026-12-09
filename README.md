@@ -58,11 +58,10 @@ Replaces PHP `mail()` with a real mail provider, so contact-form, WooCommerce an
 
 ## Installation
 
-1. Download this repository and rename the folder to `rok-mail`.
-2. Zip the `rok-mail` folder.
-3. In WordPress go to **Plugins → Add New → Upload Plugin**, upload the zip and activate it.
-4. Open **Rok Mailer → Settings**, click a mailer logo and enter its details.
-5. Open **Rok Mailer → Email Test** and send a test email.
+1. Download the latest **`rok-mailer.zip`** from the [Releases page](https://github.com/rokonlineofficial/rok-mailer/releases/latest).
+2. In WordPress go to **Plugins → Add New → Upload Plugin**, upload the zip and activate it.
+3. Open **Rok Mailer → Settings**, click a mailer logo and enter its details.
+4. Open **Rok Mailer → Email Test** and send a test email.
 
 **Requirements:** WordPress 5.7+, PHP 7.4+ (OpenSSL recommended).
 
